@@ -27,6 +27,7 @@ As a result of request, you will get a JSON page containing bytes of minimap for
 To get a minimap image, you have to decode provided base64 string and dump received bytes into file.<br>
 If map with specified hash is not found, 404 error is served.<br>
 ## Get a filtered list of maps:<br>
+_note: this list includes basic map information with url and minimap for it._
 ### Simple list for mod:<br>
 <pre>http://resource.open-ra.org/map/list/MOD</pre>
 _where **MOD** is a mod name (ra,d2k,cnc, etc.)._<br>
