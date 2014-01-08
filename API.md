@@ -27,3 +27,28 @@ As a result of request, you will get a JSON page containing bytes of minimap for
 To get a minimap image, you have to decode provided base64 string and dump received bytes into file.<br>
 If map with specified hash is not found, 404 error is served.<br>
 ## Get a filtered list of maps:<br>
+### Simple list for mod:<br>
+<pre>http://resource.open-ra.org/map/list/MOD</pre>
+_where **MOD** is a mod name (ra,d2k,cnc, etc.)._<br>
+As a result of request, you will get a JSON page for 1 or more maps.<br>
+If mod is invalid, 404 error is served.<br>
+### Change order of result items:<br>
+<pre>http://resource.open-ra.org/map/list/MOD/ORDER</pre>
+_where **MOD** is a mod name (ra,d2k,cnc, etc.) and **ORDER** is one of: **players**,**-players**,**posted**,**-posted**,**rating**,**-rating**.<br>
+<pre>players: sort by map slots, descending</pre>
+<pre>posted: sort by date of publishing, descending</pre>
+<pre>rating: sort by rating for map, descending</pre>
+Adding "**-**" char at the beginning of filter name, will reverse order.<br>
+If mod is invalid, 404 error is served.<br>
+### Show maps made by some author:<br>
+<pre>http://resource.open-ra.org/map/list/MOD/author/AUTHORNAME</pre>
+_where **MOD** is a mod name (ra,d2k,cnc, etc.) and **AUTHORNAME** is a name of author for maps._<br>
+As a result of request, you will get a JSON page for 1 or more maps made by specified author.<br>
+If mod is invalid, 404 error is served; If author is not found, empty JSON list is served.<br>
+### Show maps uploaded by some person:<br>
+<pre>http://resource.open-ra.org/map/list/MOD/uploader/UPLOADERNAME</pre>
+_where **MOD** is a mod name (ra,d2k,cnc, etc.) and **UPLOADERNAME** is a name of person who uploaded maps you want to see._<br>
+As a result of request, you will get a JSON page for 1 or more maps uploaded by specified person.<br>
+If mod is invalid, 404 error is served; If uploader is not found, empty JSON list is served.<br>
+
+
