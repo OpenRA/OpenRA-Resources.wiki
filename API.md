@@ -34,7 +34,7 @@ As a result of request, you will get a JSON page for 1 or more maps.<br>
 If mod is invalid, 404 error is served.<br>
 ### Change order of result items:<br>
 <pre>http://resource.open-ra.org/map/list/MOD/ORDER</pre>
-_where **MOD** is a mod name (ra,d2k,cnc, etc.) and **ORDER** is one of: **players**,**-players**,**posted**,**-posted**,**rating**,**-rating**.<br>
+_where **MOD** is a mod name (ra,d2k,cnc, etc.) and **ORDER** is one of: **players**,**-players**,**posted**,**-posted**,**rating**,**-rating**._<br>
 <pre>players: sort by map slots, descending</pre>
 <pre>posted: sort by date of publishing, descending</pre>
 <pre>rating: sort by rating for map, descending</pre>
