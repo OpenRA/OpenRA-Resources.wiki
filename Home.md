@@ -1,4 +1,4 @@
 Welcome to the OpenRA-Content-Engine wiki!
 
 [[MapAPI]]<br>
-[[CrashReportAPI]]
+[[Crash Report API]]
