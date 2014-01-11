@@ -57,3 +57,4 @@ _where **MOD** is a mod name (ra,d2k,cnc, etc.)._<br>
 AS a result of request, you will get a simple page downloaded with filename equal to **MOD** containing a list of map urls separated by new line.<br>
 Only 'good' maps appear in that list and only the latest revision of a particular map.<br>
 Note that dedicated server admins do not actually need to use this API as there is a trigger on website itself which uses it and dumps symlinks to maps into RSYNC directory, which is more comfortable to manage.<br>
+If list of url's is empty, 404 error is served (unknown mod or no maps allowed for downloading).<br>
