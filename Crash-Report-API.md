@@ -4,4 +4,7 @@ Usage:<br>
 Accessing this page it's required to send POST request with:<br>
 ```gameID: Game's UID```<br>
 ```desync: False|True```<br>
-and FILES including exception.log and (if it's desync) syncreport.log<br>
+and FILES (with name="logs") including log files compressed into zip archive (no sub directories inside!)<br>
+<br>
+Example:<br />
+<pre>curl -F gameID=<b>PUTIDHERE</b> -F desync=False -F "logs=@<b>PATHTOFILE.zip</b>" http://resource.open-ra.org/crashlogs/</pre>
