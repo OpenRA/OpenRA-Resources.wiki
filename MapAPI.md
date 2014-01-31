@@ -56,5 +56,11 @@ If mod is invalid, 404 error is served; If uploader is not found, empty JSON lis
 _where **MOD** is a mod name (ra,d2k,cnc, etc.)._<br>
 AS a result of request, you will get a simple page downloaded with filename equal to **MOD** containing a list of map urls separated by new line.<br>
 Only 'good' maps appear in that list and only the latest revision of a particular map.<br>
-Note that dedicated server admins do not actually need to use this API as there is a trigger on website itself which uses it and dumps symlinks to maps into RSYNC directory, which is more comfortable to manage.<br>
+Note that dedicated server admins do not actually need to use this API as there is a trigger on website itself which uses it and dumps symlinks to maps into RSYNC directory, which is more comfortable to manage ([see docs](https://github.com/ihptru/OpenRA-Content-Engine/wiki/Sync-maps-over-RSYNC)).<br>
+If list of url's is empty, 404 error is served (unknown mod or no maps allowed for downloading).<br>
+## Get a list of ALL maps (those which can be served by a request of OpenRA) in simple format for dedicated servers usage:<br>
+<pre>http://resource.open-ra.org/map/syncall/MOD</pre>
+_where **MOD** is a mod name (ra,d2k,cnc, etc.)._<br>
+AS a result of request, you will get a simple page downloaded with filename equal to **MOD** containing a list of map urls separated by new line.<br>
+Note that dedicated server admins do not actually need to use this API as there is a trigger on website itself which uses it and dumps symlinks to maps into RSYNC directory, which is more comfortable to manage ([see docs](https://github.com/ihptru/OpenRA-Content-Engine/wiki/Sync-maps-over-RSYNC)).<br>
 If list of url's is empty, 404 error is served (unknown mod or no maps allowed for downloading).<br>
