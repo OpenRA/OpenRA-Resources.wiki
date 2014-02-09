@@ -1,4 +1,5 @@
 ### API is used to post crash logs if OpenRA game occurred an exception.<br>
+### Note: officially this API is not used.<br>
 Usage:<br>
 <pre>http://resource.open-ra.org/crashlogs/</pre>
 Accessing this page it's required to send POST request with:<br>
