@@ -1,7 +1,7 @@
 ### API is used to post crash logs if OpenRA game occurred an exception.<br>
 ### Note: officially this API is not used.<br>
 Usage:<br>
-<pre>http://resource.open-ra.org/crashlogs/</pre>
+<pre>http://resource.openra.net/crashlogs/</pre>
 Accessing this page it's required to send POST request with:<br>
 ```gameID: Game's UID```<br>
 ```desync: False|True```<br>
@@ -9,4 +9,4 @@ Accessing this page it's required to send POST request with:<br>
 and FILES (with name="logs") including log files compressed into zip archive (no sub directories inside!)<br>
 <br>
 Example:<br />
-<pre>curl -F gameID=<b>PUTIDHERE</b> -F desync=False -F description=<b>test</b> -F "logs=@<b>PATHTOFILE.zip</b>" http://resource.open-ra.org/crashlogs/</pre>
+<pre>curl -F gameID=<b>PUTIDHERE</b> -F desync=False -F description=<b>test</b> -F "logs=@<b>PATHTOFILE.zip</b>" http://resource.openra.net/crashlogs/</pre>
