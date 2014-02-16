@@ -1,7 +1,7 @@
 **RSYNC** server: ```rsync://resource.openra.net/```<br />
 There are 2 directories with maps in there, ```maps``` is for dedicated servers usage, ```MapAPImirror``` is a mirror for [Map API](https://github.com/ihptru/OpenRA-Content-Engine/wiki/Set-up-MapAPI-mirror)<br />
 <br />
-Example of a command you can add to your crontab file to rsync maps for your dedicated server:
+Example of a command you can add to your crontab file to sync maps for your dedicated servers:
 
 ```rsync --delete -ap rsync://resource.openra.net/maps/ /home/<username/.openra/maps/```
 
