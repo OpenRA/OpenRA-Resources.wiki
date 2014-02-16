@@ -10,7 +10,7 @@ rsync --delete -ap rsync://resource.openra.net/MapAPImirror/ /path/to/where/you/
 ```
 
 #### Second step, configure client
-You have to set up a small Django project: [https://github.com/ihptru/openraMapAPImirror](https://github.com/ihptru/openraMapAPImirror)<br />
+You have to set up a small Django project: [OpenRA Map API mirror Client](https://github.com/ihptru/openraMapAPImirror)<br />
 It does not require any additional dependencies, only Django Web Framework.<br />
 It's simple enough so you can use Django embedded web server to run it (just change address:port):
 
