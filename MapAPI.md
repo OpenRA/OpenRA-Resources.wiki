@@ -62,5 +62,4 @@ If list of url's is empty, 404 error is served (unknown mod or no maps allowed f
 <pre>http://resource.openra.net/map/syncall/MOD</pre>
 _where **MOD** is a mod name (ra,d2k,cnc, etc.)._<br>
 AS a result of request, you will get a simple page downloaded with filename equal to **MOD** containing a list of ALL map urls (even broken and not suitable for playing) separated by new line.<br>
-<br>
 If list of url's is empty, 404 error is served (unknown mod or no maps found).<br>
