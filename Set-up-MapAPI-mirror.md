@@ -1,3 +1,4 @@
+_deprecated_
 ####There are 2 global steps:
  * setup RSYNC client to fetch maps (you will get only maps which are approved by a primary Map API)
  * configure and run [OpenRA Map API mirror Client](https://github.com/ihptru/openraMapAPImirror)
