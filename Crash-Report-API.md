@@ -10,3 +10,5 @@ and FILES (with name="logs") including log files compressed into zip archive (no
 <br>
 Example:<br />
 <pre>curl -F gameID=<b>PUTIDHERE</b> -F desync=False -F description=<b>test</b> -F "logs=@<b>PATHTOFILE.zip</b>" http://resource.openra.net/crashlogs/</pre>
+<br />
+_make sure you have <b>@</b> char set before path to zip file.
