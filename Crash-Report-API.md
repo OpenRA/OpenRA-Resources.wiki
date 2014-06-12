@@ -12,3 +12,5 @@ Example:<br />
 <pre>curl -F gameID=<b>PUTIDHERE</b> -F desync=False -F description=<b>test</b> -F "logs=@<b>PATHTOFILE.zip</b>" http://resource.openra.net/crashlogs/</pre>
 <br />
 _make sure you have **@** char set before path to zip file_
+
+Reports will be posted at https://github.com/ihptru/OpenRA/issues automatically.
