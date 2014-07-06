@@ -7,4 +7,4 @@ There are 4 reasons why map can't be automatically downloaded by OpenRA game:
 
 If one of above statements is met, map is forbidden for in-game downloading.
 
-_Notice:"downloading" fields in MapAPI includes all 4 checks!_
+_Notice:"downloading" field in MapAPI includes all 4 checks!_
