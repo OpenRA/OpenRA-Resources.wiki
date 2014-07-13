@@ -64,11 +64,16 @@ If **/yaml/** prefix is added in the end of URL, YAML page will be served.<br>
 _where **MOD** is a mod name (ra,d2k,cnc, etc.) and **AUTHORNAME** is a name of author for maps._<br>
 As a result of request, you will get a JSON page for 1 or more maps made by specified author.<br>
 If mod is invalid, 404 error is served; If author is not found, empty JSON list is served.<br>
+If **/yaml/** prefix is added in the end of URL, YAML page will be served.<br>
 ### Show maps uploaded by some person:<br>
 <pre>http://resource.openra.net/map/list/MOD/uploader/UPLOADERNAME</pre>
 _where **MOD** is a mod name (ra,d2k,cnc, etc.) and **UPLOADERNAME** is a name of person who uploaded maps you want to see._<br>
 As a result of request, you will get a JSON page for 1 or more maps uploaded by specified person.<br>
 If mod is invalid, 404 error is served; If uploader is not found, empty JSON list is served.<br>
+If **/yaml/** prefix is added in the end of URL, YAML page will be served.<br>
+
+***
+
 ## Get a filtered list of maps in simple format for dedicated servers usage:<br>
 <pre>http://resource.openra.net/map/sync/MOD</pre>
 _where **MOD** is a mod name (ra,d2k,cnc, etc.)._<br>
