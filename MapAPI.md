@@ -11,12 +11,12 @@ You must be more exact to find map you need.<br>
 As a result of request, you will get a JSON page with basic map information.<br>
 If map with specified title is not found, 404 error is served.<br>
 ## Get map info by hash:<br>
-<pre>http://resource.openra.net/map/hash/MAPHASH</pre>
+<pre>http://resource.openra.net/map/hash/MAPHASH[,MAPHASH1,MAPHASHn]</pre>
 _where **MAPHASH** is a hash uid for requested map._<br>
 As a result of request, you will get a JSON page with basic map information.<br>
 If map with specified hash is not found, 404 error is served.<br>
 ## Get map info by ID:<br>
-<pre>http://resource.openra.net/map/id/MAP_ID</pre>
+<pre>http://resource.openra.net/map/id/MAP_ID[,MAP_ID1,MAP_IDn]</pre>
 _where **MAP_ID** is an ID for requested map._<br>
 As a result of request, you will get a JSON page with basic map information.<br>
 If map with specified ID is not found, 404 error is served.<br>
