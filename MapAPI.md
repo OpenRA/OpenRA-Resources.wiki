@@ -40,6 +40,9 @@ If **/yaml/** prefix is added in the end of URL, YAML page will be served.<br>
 <pre>http://resource.openra.net/map/lastmap/</pre>
 As a result of request, you will get a JSON page with basic map information.<br>
 If **/yaml/** prefix is added in the end of URL, YAML page will be served.<br>
+
+***
+
 ## Get a filtered list of maps:<br>
 _note: this list includes basic map information with url and minimap for it._
 ### Simple list for mod:<br>
