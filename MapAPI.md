@@ -31,6 +31,9 @@ _where **MAPHASH** is a hash uid for requested map._<br>
 As a result of request, you will get a JSON page containing bytes of minimap for requested map encoded using base64 encoding; there will be some additional info you might need.<br>
 To get a minimap image, you have to decode provided base64 string and dump received bytes into file.<br>
 If map with specified hash is not found, 404 error is served.<br>
+## Get info of the newest map:<br>
+<pre>http://resource.openra.net/map/lastmap/</pre>
+As a result of request, you will get a JSON page with basic map information.<br>
 ## Get a filtered list of maps:<br>
 _note: this list includes basic map information with url and minimap for it._
 ### Simple list for mod:<br>
