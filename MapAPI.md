@@ -15,6 +15,11 @@ If map with specified title is not found, 404 error is served.<br>
 _where **MAPHASH** is a hash uid for requested map._<br>
 As a result of request, you will get a JSON page with basic map information.<br>
 If map with specified hash is not found, 404 error is served.<br>
+## Get map info by ID:<br>
+<pre>http://resource.openra.net/map/id/MAP_ID</pre>
+_where **MAP_ID** is an ID for requested map._<br>
+As a result of request, you will get a JSON page with basic map information.<br>
+If map with specified ID is not found, 404 error is served.<br>
 ## Get map url by hash<br>
 <pre>http://resource.openra.net/map/url/MAPHASH</pre>
 _where **MAPHASH** is a hash uid for requested map._<br>
