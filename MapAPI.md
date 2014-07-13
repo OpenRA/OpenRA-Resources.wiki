@@ -10,30 +10,36 @@ _where **MAPTITLE** is a part of map's title for requested map._<br>
 You must be more exact to find map you need.<br>
 As a result of request, you will get a JSON page with basic map information.<br>
 If map with specified title is not found, 404 error is served.<br>
+If **/yaml/** prefix is added in the end of URL, YAML page will be served.<br>
 ## Get map info by hash:<br>
 <pre>http://resource.openra.net/map/hash/MAPHASH[,MAPHASH1,MAPHASHn]</pre>
 _where **MAPHASH** is a hash uid for requested map._<br>
 As a result of request, you will get a JSON page with basic map information.<br>
 If map with specified hash is not found, 404 error is served.<br>
+If **/yaml/** prefix is added in the end of URL, YAML page will be served.<br>
 ## Get map info by ID:<br>
 <pre>http://resource.openra.net/map/id/MAP_ID[,MAP_ID1,MAP_IDn]</pre>
 _where **MAP_ID** is an ID for requested map._<br>
 As a result of request, you will get a JSON page with basic map information.<br>
 If map with specified ID is not found, 404 error is served.<br>
+If **/yaml/** prefix is added in the end of URL, YAML page will be served.<br>
 ## Get map url by hash<br>
 <pre>http://resource.openra.net/map/url/MAPHASH</pre>
 _where **MAPHASH** is a hash uid for requested map._<br>
 AS a result of request, you will get a JSON page containing map's url and some additional info you might need.<br>
 If map with specified hash is not found, 404 error is served.<br>
+If **/yaml/** prefix is added in the end of URL, YAML page will be served.<br>
 ## Get minimap by hash:<br>
 <pre>http://resource.openra.net/map/minimap/MAPHASH</pre>
 _where **MAPHASH** is a hash uid for requested map._<br>
 As a result of request, you will get a JSON page containing bytes of minimap for requested map encoded using base64 encoding; there will be some additional info you might need.<br>
 To get a minimap image, you have to decode provided base64 string and dump received bytes into file.<br>
 If map with specified hash is not found, 404 error is served.<br>
+If **/yaml/** prefix is added in the end of URL, YAML page will be served.<br>
 ## Get info of the newest map:<br>
 <pre>http://resource.openra.net/map/lastmap/</pre>
 As a result of request, you will get a JSON page with basic map information.<br>
+If **/yaml/** prefix is added in the end of URL, YAML page will be served.<br>
 ## Get a filtered list of maps:<br>
 _note: this list includes basic map information with url and minimap for it._
 ### Simple list for mod:<br>
@@ -49,6 +55,7 @@ _where **MOD** is a mod name (ra,d2k,cnc, etc.) and **ORDER** is one of: **playe
 <pre>rating: sort by rating for map, descending</pre>
 Adding "**-**" char at the beginning of filter name, will reverse order.<br>
 If mod is invalid, 404 error is served.<br>
+If **/yaml/** prefix is added in the end of URL, YAML page will be served.<br>
 ### Show maps made by some author:<br>
 <pre>http://resource.openra.net/map/list/MOD/author/AUTHORNAME</pre>
 _where **MOD** is a mod name (ra,d2k,cnc, etc.) and **AUTHORNAME** is a name of author for maps._<br>
