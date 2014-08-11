@@ -22,3 +22,5 @@ python manage.py runserver 127.0.0.1:8000
 
 or you can set it up to work with any other webserver.<br /><br />
 The only additional thing you have to do is to change ```PATH_TO_MAPS``` setting in ```openraMapAPI/settings.py``` file to point it to a location where you store maps over RSYNC.
+
+**_deprecated_** (_and functionality at OpenRA Resource Center is removed_)
