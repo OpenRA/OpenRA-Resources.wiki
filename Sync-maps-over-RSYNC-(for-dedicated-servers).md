@@ -1,5 +1,5 @@
 **RSYNC** server: `rsync://resource.openra.net/`<br />
-There is a directory with maps in there called `maps`<br />
+Directory you need to sync with is `maps`<br />
 <br />
 Example of a command you can add to your crontab file to sync maps for your dedicated servers:
 
