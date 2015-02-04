@@ -13,4 +13,5 @@ Example:<br />
 <br />
 _make sure you have **@** char set before path to zip file_
 
-Reports will be posted at https://github.com/ihptru/OpenRA/issues automatically.
+Reports will be posted at https://github.com/ihptru/OpenRA/issues or appended to existings issues automatically.<br>
+Gists and gist diffs will be created for syncreports.
