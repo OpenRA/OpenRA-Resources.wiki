@@ -1,5 +1,5 @@
 # Map API
-## Download map using it's Hash:<br>
+## Download map using its Hash:<br>
 <pre>http://resource.openra.net/map/MAPHASH</pre>
 _where **MAPHASH** is a hash uid for requested map._<br>
 Map will be served with Content-Disposition header and name will look like: **mapname-revisionid.oramap**.<br>
