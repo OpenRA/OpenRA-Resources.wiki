@@ -11,6 +11,6 @@ This is a community initiative, be prepared to get your hands dirty.
     wget https://github.com/OpenRA/OpenRA/releases/download/release-20151224/openra_release.20151224_all.deb
     sudo dpkg -i openra_release.20151224_all.deb 
     
-    cp /usr/lib/openra/launch-dedicated.sh /usr/lib/openra/my-dedicated.sh
+    sudo cp /usr/lib/openra/launch-dedicated.sh /usr/lib/openra/my-dedicated.sh
 
 Now edit `/usr/lib/openra/my-dedicated.sh` server's settings as explained at [installation steps]().
