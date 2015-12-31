@@ -11,6 +11,24 @@ This is a community initiative, be prepared to get your hands dirty.
     wget https://github.com/OpenRA/OpenRA/releases/download/release-20151224/openra_release.20151224_all.deb
     sudo dpkg -i openra_release.20151224_all.deb 
     
+    sudo useradd -d /home/openra -m -s /sbin/nologin openra
+    sudo cat << EOF > /lib/systemd/system/openra.service
+    [Unit]
+    Description=OpenRA dedicated server
+    After=ssh.service
+
+    [Service]
+    ExecStart=/usr/lib/openra/start_openra.sh
+    ExecReload=/bin/kill -HUP $MAINPID
+    KillMode=process
+    Restart=on-failure
+    WorkingDirectory=/usr/lib/openra
+    User=openra
+
+    [Install]
+    Alias=openra.service
+    EOF
+
     sudo cp /usr/lib/openra/launch-dedicated.sh /usr/lib/openra/my-dedicated.sh
 
-Now edit `/usr/lib/openra/my-dedicated.sh` server's settings as explained at [installation steps]().
+Now edit `/usr/lib/openra/my-dedicated.sh` server's settings as explained at [installation steps](https://github.com/OpenRA/OpenRA/wiki/Dedicated).
