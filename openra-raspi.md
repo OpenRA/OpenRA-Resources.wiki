@@ -1,0 +1,16 @@
+There are many linux distributions ready for raspberrypi. The following list provides package dependencies required for running OpenRa as dedicated server.
+
+This is a community initiative, be prepared to get your hands dirty.
+
+## Running on Raspbian
+    sudo apt-get install mono-runtime libmono2.0-cil libsdl2-2.0 \ 
+                         libmono-system-core4.0-cil libmono-system-drawing4.0-cil libmono-system-data4.0-cil \ 
+                         libmono-system-numerics4.0-cil libmono-system-runtime-serialization4.0-cil \
+                         libmono-system-xml-linq4.0-cil libgl1-mesa-dri liblua5.1-0
+       
+    wget https://github.com/OpenRA/OpenRA/releases/download/release-20151224/openra_release.20151224_all.deb
+    sudo dpkg -i openra_release.20151224_all.deb 
+    
+    cp /usr/lib/openra/launch-dedicated.sh /usr/lib/openra/my-dedicated.sh
+
+Now edit `/usr/lib/openra/my-dedicated.sh` server's settings as explained at [installation steps]().
