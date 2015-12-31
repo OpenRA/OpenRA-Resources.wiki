@@ -18,6 +18,8 @@ Now edit `/usr/lib/openra/my-dedicated.sh` server's settings as explained at [in
 ### Run openra dedicated on system startup
     sudo su
     useradd -d /home/openra -m -s /sbin/nologin openra
+    
+
     cat << EOF > /lib/systemd/system/openra.service
     [Unit]
     Description=OpenRA dedicated server
@@ -34,6 +36,7 @@ Now edit `/usr/lib/openra/my-dedicated.sh` server's settings as explained at [in
     [Install]
     Alias=openra.service
     EOF
+
 
     systemctl daemon-reload
     service openra start
