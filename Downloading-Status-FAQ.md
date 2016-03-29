@@ -1,11 +1,9 @@
-There are 4 reasons why map can't be automatically downloaded by OpenRA game:
+There are 3 reasons why map can't be automatically downloaded by OpenRA game:
 
-* Requires Upgrade (Lint check failed)
+* Requires Upgrade (Lint check failed for OpenRA version map was parsed by)
 * There are 3 or more active reports
 * Content owner manually clicked "set downloading false"
 
 If any of above statements is met, map is forbidden for in-game downloading.
 
-_Notice:"downloading" field in MapAPI includes all 4 checks!_
-
-As about "Synchronization with Dedicated servers" state, it's forbidden if any of above statements is met or if it was set manually to that value over User Interface.
+_Notice:"downloading" field in MapAPI includes all 3 checks!_
