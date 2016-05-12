@@ -1,6 +1,5 @@
-There are 3 reasons why map can't be automatically downloaded by OpenRA game:
+There are 2 reasons why map can't be automatically downloaded by OpenRA game:
 
-* Requires Upgrade (Lint check failed for OpenRA version map was parsed by)
 * There are 3 or more active reports
 * Content owner manually clicked "set downloading false"
 
